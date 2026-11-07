@@ -1,15 +1,34 @@
 {
   "name": "pi-gh-footer",
-  "version": "0.1.0",
-  "private": true,
+  "version": "0.1.1",
   "type": "module",
   "description": "Compact GitHub PR status for pi-footer",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "github"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/championswimmer/pi-gh-footer.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "extensions",
+    "demo/*.gif",
+    "README.md"
+  ],
   "pi": {
-    "extensions": ["./extensions/gh-footer.ts"]
+    "extensions": [
+      "./extensions/gh-footer.ts"
+    ]
   },
   "scripts": {
     "test": "node --import tsx --test test/*.test.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test"
   },
   "devDependencies": {
     "@earendil-works/pi-coding-agent": "^0.87.1",
