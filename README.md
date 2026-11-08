@@ -42,3 +42,13 @@ The first release (`0.1.0`) is published manually with `npm publish --access pub
 For subsequent releases, update the version in `package.json` and `package-lock.json` (for example, `npm version patch --no-git-tag-version`) and merge the change into `main`. Tag that commit with the matching version (for example, `git tag v0.1.1 && git push origin v0.1.1`). The release workflow checks the tag, runs typechecking and tests, and publishes to npm using trusted publishing. Stable releases use the `latest` dist-tag; prereleases use `next`.
 
 Configure the npm trusted publisher for GitHub Actions with owner `championswimmer`, repository `pi-gh-footer`, workflow `release.yml`, no environment, and permission to publish. No npm token secret is needed.
+
+## Check out my other Pi extensions
+
+- [![pi-cache-graph](https://img.shields.io/badge/📊_pi--cache--graph-orange?style=flat-square)](https://github.com/championswimmer/pi-cache-graph) — Real-time prompt cache hit rates and token metrics.
+- [![pi-checklist](https://img.shields.io/badge/✅_pi--checklist-teal?style=flat-square)](https://github.com/championswimmer/pi-checklist) — Session task checklist with dependencies and a TUI renderer.
+- [![pi-context-decisions](https://img.shields.io/badge/🧠_pi--context--decisions-indigo?style=flat-square)](https://github.com/championswimmer/pi-context-decisions) — Selects relevant skills and optionally filters tools for each task.
+- [![pi-context-prune](https://img.shields.io/badge/✂️_pi--context--prune-green?style=flat-square)](https://github.com/championswimmer/pi-context-prune) — Prunes verbose tool outputs from context while preserving history.
+- [![pi-context-usage](https://img.shields.io/badge/🪟_pi--context--usage-purple?style=flat-square)](https://github.com/championswimmer/pi-context-usage) — Dot-grid visualization of context window token usage.
+- [![pi-gauge](https://img.shields.io/badge/⚡_pi--gauge-yellow?style=flat-square)](https://github.com/championswimmer/pi-gauge) — Live tokens/sec and TTFT in the status bar.
+- [![pi-subagent-manager](https://img.shields.io/badge/🤖_pi--subagent--manager-blue?style=flat-square)](https://github.com/championswimmer/pi-subagent-manager) — Delegate work to parallel subagents and monitor their progress.
