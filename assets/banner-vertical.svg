@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+<radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#a3a473" stop-opacity=".18"/><stop offset="1" stop-color="#a3a473" stop-opacity="0"/></radialGradient>
+<radialGradient id="v" cx="50%" cy="50%" r="75%"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="#0d1116"/>
+<g stroke="#fff" stroke-opacity=".035" stroke-width="1"><path d="M40 0V1920"/><path d="M80 0V1920"/><path d="M120 0V1920"/><path d="M160 0V1920"/><path d="M200 0V1920"/><path d="M240 0V1920"/><path d="M280 0V1920"/><path d="M320 0V1920"/><path d="M360 0V1920"/><path d="M400 0V1920"/><path d="M440 0V1920"/><path d="M480 0V1920"/><path d="M520 0V1920"/><path d="M560 0V1920"/><path d="M600 0V1920"/><path d="M640 0V1920"/><path d="M680 0V1920"/><path d="M720 0V1920"/><path d="M760 0V1920"/><path d="M800 0V1920"/><path d="M840 0V1920"/><path d="M880 0V1920"/><path d="M920 0V1920"/><path d="M960 0V1920"/><path d="M1000 0V1920"/><path d="M1040 0V1920"/><path d="M0 40H1080"/><path d="M0 80H1080"/><path d="M0 120H1080"/><path d="M0 160H1080"/><path d="M0 200H1080"/><path d="M0 240H1080"/><path d="M0 280H1080"/><path d="M0 320H1080"/><path d="M0 360H1080"/><path d="M0 400H1080"/><path d="M0 440H1080"/><path d="M0 480H1080"/><path d="M0 520H1080"/><path d="M0 560H1080"/><path d="M0 600H1080"/><path d="M0 640H1080"/><path d="M0 680H1080"/><path d="M0 720H1080"/><path d="M0 760H1080"/><path d="M0 800H1080"/><path d="M0 840H1080"/><path d="M0 880H1080"/><path d="M0 920H1080"/><path d="M0 960H1080"/><path d="M0 1000H1080"/><path d="M0 1040H1080"/><path d="M0 1080H1080"/><path d="M0 1120H1080"/><path d="M0 1160H1080"/><path d="M0 1200H1080"/><path d="M0 1240H1080"/><path d="M0 1280H1080"/><path d="M0 1320H1080"/><path d="M0 1360H1080"/><path d="M0 1400H1080"/><path d="M0 1440H1080"/><path d="M0 1480H1080"/><path d="M0 1520H1080"/><path d="M0 1560H1080"/><path d="M0 1600H1080"/><path d="M0 1640H1080"/><path d="M0 1680H1080"/><path d="M0 1720H1080"/><path d="M0 1760H1080"/><path d="M0 1800H1080"/><path d="M0 1840H1080"/><path d="M0 1880H1080"/></g>
+<rect width="1080" height="1920" fill="url(#v)"/>
+<circle cx="540" cy="1780" r="520" fill="url(#g)" opacity=".6"/>
+<rect x="72" y="150" width="14" height="14" fill="#a3a473"/>
+<text x="98" y="164" font-family="Departure Mono, 'DejaVu Sans Mono', monospace" font-size="26" fill="#757d89">pi extension</text>
+<g stroke="#757d89" stroke-width="2" fill="none"><path d="M1008 150v14M1001 157h14"/><path d="M944 150v14M937 157h14" stroke="#495059"/></g>
+<circle cx="540" cy="510" r="420" fill="url(#g)"/>
+<rect x="332" y="302" width="440" height="440" rx="76" fill="#212730" stroke="#495059" stroke-width="2"/>
+<g transform="translate(320 290) scale(0.859375)">
+<clipPath id="tt"><rect width="512" height="512" rx="88"/></clipPath>
+<rect width="512" height="512" rx="88" fill="#161d27"/>
+<g clip-path="url(#tt)" stroke="#fff" stroke-opacity=".04" stroke-width="1"><path d="M32 0V512M0 32H512"/><path d="M64 0V512M0 64H512"/><path d="M96 0V512M0 96H512"/><path d="M128 0V512M0 128H512"/><path d="M160 0V512M0 160H512"/><path d="M192 0V512M0 192H512"/><path d="M224 0V512M0 224H512"/><path d="M256 0V512M0 256H512"/><path d="M288 0V512M0 288H512"/><path d="M320 0V512M0 320H512"/><path d="M352 0V512M0 352H512"/><path d="M384 0V512M0 384H512"/><path d="M416 0V512M0 416H512"/><path d="M448 0V512M0 448H512"/><path d="M480 0V512M0 480H512"/></g>
+<rect x="6" y="6" width="500" height="500" rx="82" fill="none" stroke="#495059" stroke-width="2"/>
+<g fill="none" stroke="#757d89" stroke-width="2"><path d="M28 48V28H48"/><path d="M28 464V484H48"/><path d="M484 48V28H464"/><path d="M484 464V484H464"/></g>
+<g shape-rendering="crispEdges"><rect x="88" y="88" width="72" height="72" fill="#a3a473"/><rect x="112" y="112" width="24" height="24" fill="#161d27"/><rect x="88" y="228" width="72" height="72" fill="#a3a473"/><rect x="112" y="252" width="24" height="24" fill="#161d27"/><rect x="352" y="228" width="72" height="72" fill="#a3a473"/><rect x="376" y="252" width="24" height="24" fill="#161d27"/><rect x="112" y="160" width="24" height="68" fill="#a3a473"/><rect x="376" y="112" width="24" height="116" fill="#a3a473"/><rect x="244" y="88" width="156" height="24" fill="#a3a473"/><rect x="220" y="64" width="24" height="72" fill="#a3a473"/><rect x="196" y="76" width="24" height="48" fill="#a3a473"/><rect x="172" y="88" width="24" height="24" fill="#a3a473"/><rect x="88" y="332" width="336" height="92" fill="#212730"/><rect x="89" y="333" width="334" height="90" fill="none" stroke="#495059" stroke-width="2"/><rect x="116" y="354" width="48" height="48" fill="#5db87a"/><rect x="232" y="354" width="48" height="48" fill="#F1BE58"/><rect x="348" y="354" width="48" height="48" fill="#F09082"/></g></g>
+<text x="148" y="868" font-family="Departure Mono, 'DejaVu Sans Mono', monospace" font-size="96" fill="#ebe7e4">pi-gh-footer</text>
+<rect x="898" y="796" width="44" height="76" fill="#a3a473"/>
+<text x="540" y="930" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-size="32" fill="#9fa4ab" text-anchor="middle">Compact PR number and check counts, in-footer</text>
+<rect x="72" y="1000" width="936" height="460" rx="10" fill="#161d27" stroke="#495059" stroke-width="2"/>
+<path d="M73 1060H1007" stroke="#495059" stroke-width="2"/>
+<g fill="#495059"><circle cx="106" cy="1030" r="8"/><circle cx="132" cy="1030" r="8"/><circle cx="158" cy="1030" r="8"/></g>
+<text x="192" y="1038" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-size="24" fill="#757d89">pi footer</text>
+<rect x="100" y="1096" width="880" height="96" rx="8" fill="#212730" stroke="#495059" stroke-width="2"/>
+<g transform="translate(108 0)">
+<g transform="translate(150 1144) scale(1.5) translate(-487 -336)"><g fill="none" stroke="#a3a473" stroke-width="2.2"><circle cx="476" cy="346" r="4"/><circle cx="476" cy="326" r="4"/><circle cx="498" cy="346" r="4"/><path d="M476 330v12M498 342v-10q0-6-6-6h-4"/></g></g>
+<text x="195" y="1156" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-size="34" font-weight="700" fill="#a3a473">#41208</text>
+<path d="M195 1166H318" stroke="#a3a473" stroke-width="2.5"/>
+<text x="352" y="1156" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-size="34" fill="#757d89">·</text>
+<g transform="translate(440 1144) scale(1.5) translate(-646 -336)"><g fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="646" cy="336" r="10" stroke="#5db87a"/><path d="M641 336l4 4 7-8" stroke="#5db87a"/></g></g>
+<g transform="translate(580 1144) scale(1.5) translate(-716 -336)"><g fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="716" cy="336" r="10" stroke="#e8993a"/><path d="M716 330v6l4 3" stroke="#e8993a"/></g></g>
+<g transform="translate(720 1144) scale(1.5) translate(-790 -336)"><g fill="none" stroke-width="2.2" opacity=".45" stroke-dasharray="4 4"><circle cx="790" cy="336" r="10" stroke="#e8704f"/></g></g>
+<text x="472" y="1156" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-size="34" font-weight="700" fill="#5db87a">3</text>
+<text x="612" y="1156" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-size="34" font-weight="700" fill="#e8993a">1</text>
+<text x="752" y="1156" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-size="34" fill="#757d89" opacity=".5">0</text>
+<path d="M256 1192V1270" stroke="#a3a473" stroke-width="2"/><circle cx="256" cy="1192" r="4" fill="#a3a473"/>
+<text x="240" y="1302" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-size="28" fill="#d5d8db">OSC 8 link on #41208</text>
+<path d="M720 1192V1380" stroke="#757d89" stroke-width="2" stroke-dasharray="5 5"/><circle cx="720" cy="1192" r="4" fill="#757d89"/>
+<text x="736" y="1412" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-size="28" fill="#d5d8db" text-anchor="end">zero counts hidden</text>
+</g>
+<text x="540" y="1556" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-size="28" fill="#a3a473" text-anchor="middle"><tspan fill="#a3a473">$</tspan><tspan fill="#9fa4ab" dx="14">pi install npm:pi-gh-footer</tspan></text>
+<text x="540" y="1604" font-family="CommitMono, 'DejaVu Sans Mono', monospace" font-size="22" fill="#757d89" text-anchor="middle">github.com/championswimmer/pi-gh-footer</text>
+</svg>
