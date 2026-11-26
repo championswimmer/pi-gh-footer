@@ -1,4 +1,4 @@
-# pi-gh-footer
+# <img src="https://raw.githubusercontent.com/championswimmer/pi-gh-footer/main/assets/icon.png" width="44" height="44" align="absmiddle" alt=""> pi-gh-footer
 
 [![npm version](https://img.shields.io/npm/v/pi-gh-footer.svg)](https://www.npmjs.com/package/pi-gh-footer)
 [![npm downloads](https://img.shields.io/npm/dm/pi-gh-footer.svg)](https://www.npmjs.com/package/pi-gh-footer)
