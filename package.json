@@ -23,7 +23,8 @@
   "pi": {
     "extensions": [
       "./extensions/gh-footer.ts"
-    ]
+    ],
+    "image": "https://raw.githubusercontent.com/championswimmer/pi-gh-footer/main/assets/banner.png"
   },
   "scripts": {
     "test": "node --import tsx --test test/*.test.ts",
