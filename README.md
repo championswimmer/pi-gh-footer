@@ -1,5 +1,8 @@
 # pi-gh-footer
 
+[![npm version](https://img.shields.io/npm/v/pi-gh-footer.svg)](https://www.npmjs.com/package/pi-gh-footer)
+[![npm downloads](https://img.shields.io/npm/dm/pi-gh-footer.svg)](https://www.npmjs.com/package/pi-gh-footer)
+
 Compact PR status for [Pi](https://github.com/badlogic/pi-mono) + [pi-footer](https://www.npmjs.com/package/pi-footer): ` #41208 ·   3    1`. Nerd Font glyphs, colored passed/running/failed indicators (only nonzero states appear), and an OSC 8 link on **only** the PR number.
 
 Maple Mono NF:
