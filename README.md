@@ -1,9 +1,32 @@
-# <img src="https://raw.githubusercontent.com/championswimmer/pi-gh-footer/main/assets/icon.png" width="44" height="44" align="absmiddle" alt=""> pi-gh-footer
+![pi-gh-footer](https://raw.githubusercontent.com/championswimmer/pi-gh-footer/main/assets/banner.png)
 
 [![npm version](https://img.shields.io/npm/v/pi-gh-footer.svg)](https://www.npmjs.com/package/pi-gh-footer)
 [![npm downloads](https://img.shields.io/npm/dm/pi-gh-footer.svg)](https://www.npmjs.com/package/pi-gh-footer)
 
 Compact PR status for [Pi](https://github.com/badlogic/pi-mono) + [pi-footer](https://www.npmjs.com/package/pi-footer): ` #41208 ·   3    1`. Nerd Font glyphs, colored passed/running/failed indicators (only nonzero states appear), and an OSC 8 link on **only** the PR number.
+
+## Install
+
+This extension needs [pi-footer](https://www.npmjs.com/package/pi-footer) as the footer host:
+
+```bash
+pi install npm:pi-footer
+pi install npm:pi-gh-footer
+```
+
+Disable `pi-pr-status` if installed (it writes the same status key), then reload Pi.
+
+### Requirements
+
+Requires `git`, authenticated `gh`, a Nerd Font, and an OSC 8-capable terminal.
+
+## Why use it
+
+- See your PR's number, state and check results in the Pi footer without leaving the terminal.
+- Compact output: only nonzero passed/running/failed counts appear.
+- The PR number is an OSC 8 link, so it opens the PR in one click.
+- Picks up the current branch's PR, or a PR URL from your input, and refreshes every 30 seconds.
+- Individual widgets let you arrange and style each part in pi-footer.
 
 Maple Mono NF:
 
@@ -13,14 +36,9 @@ Victor Mono Nerd Font:
 
 ![PR footer in Victor Mono Nerd Font](demo/victor-mono.gif)
 
-Requires `git`, authenticated `gh`, a Nerd Font, and an OSC 8-capable terminal.
+## How to use
 
-```sh
-pi install npm:pi-footer
-pi install npm:pi-gh-footer
-```
-
-Disable `pi-pr-status` if installed (it writes the same status key); reload Pi. In `/footer`, choose **one** of:
+In `/footer`, choose **one** of:
 
 - **Extension Status**: `externalStatusKey: "pr-status"` — complete summary, compatible with existing footer config. Use `fg: "default"`, no extra icon.
 - **Event Value**: set `widgetId` to any ID below and arrange/style widgets in pi-footer. Events use `pi-footer:update-widget` with `{ widgetId, value: string | null }`; missing PRs clear values.
@@ -35,6 +53,8 @@ Disable `pi-pr-status` if installed (it writes the same status key); reload Pi. 
 | `gh-pr-repo` / `gh-pr-title` | repository / title |
 
 Example custom widgets: `gh-pr-number` with icon ` `, then the three raw counts with icons ` `, ` `, ` ` and foregrounds green/yellow/red. The current branch's PR takes priority; otherwise a PR URL in user input is used. Updates every 30 seconds.
+
+## Development
 
 Development: `npm ci && npm test && npm run typecheck`. Screenshots: `vhs demo/maple-mono.tape` / `vhs demo/victor-mono.tape` (from repo root; install the named fonts first).
 
@@ -55,3 +75,4 @@ Configure the npm trusted publisher for GitHub Actions with owner `championswimm
 - [![pi-context-usage](https://img.shields.io/badge/🪟_pi--context--usage-purple?style=flat-square)](https://github.com/championswimmer/pi-context-usage) — Dot-grid visualization of context window token usage.
 - [![pi-gauge](https://img.shields.io/badge/⚡_pi--gauge-yellow?style=flat-square)](https://github.com/championswimmer/pi-gauge) — Live tokens/sec and TTFT in the status bar.
 - [![pi-subagent-manager](https://img.shields.io/badge/🤖_pi--subagent--manager-blue?style=flat-square)](https://github.com/championswimmer/pi-subagent-manager) — Delegate work to parallel subagents and monitor their progress.
+
