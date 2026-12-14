@@ -1,0 +1,7 @@
+## [0.1.2]
+
+- [Compare v0.1.1...v0.1.2](https://github.com/championswimmer/pi-gh-footer/compare/v0.1.1...v0.1.2)
+
+## [0.1.1]
+
+- [Compare v0.1.1](https://github.com/championswimmer/pi-gh-footer/commits/v0.1.1)

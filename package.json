@@ -18,18 +18,23 @@
   "files": [
     "extensions",
     "demo/*.gif",
-    "README.md"
+    "README.md",
+    "CHANGELOG.txt"
   ],
   "pi": {
     "extensions": [
       "./extensions/gh-footer.ts"
     ],
-    "image": "https://raw.githubusercontent.com/championswimmer/pi-gh-footer/main/assets/banner.png"
+    "image": "https://raw.githubusercontent.com/championswimmer/pi-gh-footer/main/assets/banner.png",
+    "changelogPath": "./CHANGELOG.txt"
   },
   "scripts": {
     "test": "node --import tsx --test test/*.test.ts",
     "typecheck": "tsc --noEmit",
-    "prepublishOnly": "npm run typecheck && npm test"
+    "prepublishOnly": "npm run typecheck && npm test",
+    "changelog:generate": "node scripts/generate-changelog.mjs --history-only",
+    "changelog:check": "node scripts/generate-changelog.mjs --history-only --check",
+    "version": "node scripts/generate-changelog.mjs && git add CHANGELOG.txt"
   },
   "devDependencies": {
     "@earendil-works/pi-coding-agent": "^0.87.1",
