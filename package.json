@@ -1,6 +1,6 @@
 {
   "name": "pi-gh-footer",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "type": "module",
   "description": "Compact GitHub PR status for pi-footer",
   "keywords": [
